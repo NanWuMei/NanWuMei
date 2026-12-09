@@ -1,11 +1,11 @@
 <p align="center">
   <a href="https://nanwumei.github.io/Nanwumei-s-Personal-Homepage/">
-    <img src="https://raw.githubusercontent.com/NanWuMei/NanWuMei/main/assets/nanwumei-signal-board.svg" width="100%" alt="Nanwumei：把想法，做成真东西。点击进入个人主页。" />
+    <img src="https://raw.githubusercontent.com/NanWuMei/NanWuMei/main/assets/nanwumei-control-deck.svg" width="100%" alt="Nanwumei · 把想法，做成真东西。点击进入个人主页。" />
   </a>
 </p>
 
 <p align="center">
-  <sub>点击上方 Signal Board，进入我的个人主页 · 项目实验室与文章</sub>
+  <sub>点击上方控制台，进入我的个人主页 · 项目实验室与文章</sub>
 </p>
 
 ## 👋 把想法，做成真东西
