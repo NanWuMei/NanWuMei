@@ -1,17 +1,8 @@
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=2F81F7&center=true&vCenter=true&width=620&lines=Idea+to+prototype+to+shipped+product;Single+Agent+%C2%B7+Traceable+RAG+%C2%B7+Vibe+Coding;A+PRD+that+ends+up+on+a+PCB" alt="Typing SVG" />
-
-**Nanwumei · 雷曜先** · 用 AI 把真实问题做成能跑、能迭代的产品：单 Agent 架构、可溯源 RAG、Vibe Coding，偶尔焊一块板子。
-
-</div>
-
-## 🔭 Focus
-
-- **单 Agent 架构**：先把 Agent Loop 跑通，再按「缺什么补什么」加组件——RAG、工具、权限、任务系统，不为架构而架构
-- **可溯源 RAG**：扫描版 PDF 分块入库、本地向量检索，正文挂文件与页码锚点，每条结论都能回原文核对
-- **产品到硬件的闭环**：PRD → 原型 → Agent → ESP32 板子，用 CLI 让 Agent 改板、改壳、出生产文件
-- **Skill 化的工作流**：把做产品的方法沉淀成 Skill（PRD 冻结、架构推导、写作复盘），少一次从零开始
+<p align="center">
+  <a href="https://nanwumei.github.io/Nanwumei-s-Personal-Homepage/">
+    <img src="https://raw.githubusercontent.com/NanWuMei/NanWuMei/main/assets/hero.svg" width="100%" alt="雷曜先 / LEI：把想法，做成真东西。点击进入个人主页。" />
+  </a>
+</p>
 
 ## 🧩 Featured Projects
 
@@ -24,11 +15,10 @@
 | [chat-practice-app](https://github.com/NanWuMei/chat-practice-app) | 「镜子」中文聊天训练工具：AI 角色陪练，结束后由苏格拉底式提问复盘，不评分、只帮你看见模式 | TypeScript · 角色蒸馏 · 复盘流程设计 |
 | [wechat-writer-skill](https://github.com/NanWuMei/wechat-writer-skill) | AIPM 写作 Skill：沟通对齐 → 头脑风暴 → 大纲确认 → 复盘反哺，让 AI 写出有个人观点的长文 | Agent Skills · 提示词工程 |
 
-## ✍️ Writing & Build Logs
+## ✍️ 最近写的
 
-- 公众号「南无玫」写产品拆解与实践记录：豆包输入法体验拆解、20 块钱租张 4090 微调 Qwen3-0.6B 再接进 Dify
-- 主页与项目手记：[nanwumei.github.io](https://nanwumei.github.io/Nanwumei-s-Personal-Homepage/)
-- 写代码之外的时间在拆产品：习惯先写 PRD 再动手，也习惯做完把过程写下来
+- [20 块钱租张 4090，练一个自己的模型](https://nanwumei.github.io/Nanwumei-s-Personal-Homepage/#articles)
+- [豆包输入法：帮我把话说清楚，但不替我决定说什么](https://nanwumei.github.io/Nanwumei-s-Personal-Homepage/#articles)
 
 ## 🛠 Tech Stack
 
