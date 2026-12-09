@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="520" viewBox="0 0 1280 520" role="img" aria-label="雷曜先 / LEI：把想法，做成真东西。AI Product Manager · Builder">
+  <rect width="1280" height="520" fill="#f4f1e8"/>
+
+  <!-- logo -->
+  <circle cx="78" cy="64" r="22" fill="#171714"/>
+  <text x="78" y="72" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',Arial,sans-serif" font-size="20" font-weight="700" fill="#d9f26e" text-anchor="middle">L</text>
+  <text x="112" y="72" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',Arial,sans-serif" font-size="21" font-weight="900" fill="#171714" letter-spacing="-0.5">雷曜先 / LEI</text>
+
+  <!-- eyebrow -->
+  <circle cx="62" cy="121" r="6" fill="#ff6433"/>
+  <circle cx="62" cy="121" r="11" fill="none" stroke="#ff6433" stroke-opacity="0.35" stroke-width="2"/>
+  <text x="84" y="126" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',Arial,sans-serif" font-size="13" font-weight="900" fill="#171714" letter-spacing="2.6">AI PRODUCT MANAGER · BUILDER</text>
+
+  <!-- headline -->
+  <text x="56" y="238" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',Arial,sans-serif" font-size="76" font-weight="900" fill="#171714" letter-spacing="-3">把想法，</text>
+  <text x="56" y="320" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',Arial,sans-serif" font-size="76" font-weight="900" fill="#171714" letter-spacing="-3">做成<tspan fill="#3155f5">真东西。</tspan></text>
+
+  <!-- copy -->
+  <text x="58" y="372" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',Arial,sans-serif" font-size="18" fill="#6d6b63">你好，我是<tspan fill="#171714" font-weight="700">雷曜先</tspan>。我拆解真实问题，用 AI 把它们做成<tspan fill="#171714" font-weight="700">能用、能看、能继续迭代</tspan>的产品。</text>
+  <text x="58" y="402" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',Arial,sans-serif" font-size="18" fill="#6d6b63">单 Agent 架构 · 可溯源 RAG · Vibe Coding · AI 硬件</text>
+
+  <!-- personal card sticker -->
+  <g transform="translate(944 104) rotate(-4)">
+    <rect x="8" y="10" width="286" height="238" fill="#171714"/>
+    <rect x="0" y="0" width="286" height="238" fill="#fffdf7" stroke="#171714" stroke-width="3"/>
+    <text x="22" y="34" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700" fill="#6d6b63" letter-spacing="1.6">PERSONAL CARD</text>
+    <text x="264" y="34" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700" fill="#6d6b63" letter-spacing="1.6">NO. 001</text>
+    <line x1="22" y1="48" x2="264" y2="48" stroke="#171714" stroke-width="2"/>
+    <text x="22" y="112" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',Arial,sans-serif" font-size="38" font-weight="900" fill="#171714" letter-spacing="-1">雷曜先</text>
+    <text x="22" y="138" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" fill="#6d6b63" letter-spacing="2">LEI YAOXIAN</text>
+    <rect x="22" y="160" width="186" height="32" fill="#d9f26e" stroke="#171714" stroke-width="2"/>
+    <text x="34" y="182" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="700" fill="#171714" letter-spacing="1.2">AIPM · INDIE BUILDER</text>
+    <text x="22" y="222" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',Arial,sans-serif" font-size="13" font-weight="700" fill="#3155f5">github.com/NanWuMei</text>
+  </g>
+
+  <!-- ticker -->
+  <rect y="446" width="1280" height="74" fill="#171714"/>
+  <text x="56" y="492" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" fill="#fffdf7" letter-spacing="3.4">AI AGENT<tspan fill="#d9f26e"> ✳ </tspan>PRODUCT DESIGN<tspan fill="#d9f26e"> ✳ </tspan>VIBE CODING<tspan fill="#d9f26e"> ✳ </tspan>AI HARDWARE<tspan fill="#d9f26e"> ✳ </tspan>KEEP BUILDING</text>
+</svg>

@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=2F81F7&center=true&vCenter=true&width=620&lines=Idea+to+prototype+to+shipped+product;Single+Agent+%C2%B7+Traceable+RAG+%C2%B7+Vibe+Coding;A+PRD+that+ends+up+on+a+PCB" alt="Typing SVG" />
+<img src="https://raw.githubusercontent.com/NanWuMei/NanWuMei/main/assets/hero.svg" alt="雷曜先 / LEI · 把想法，做成真东西。" />
 
-**Nanwumei · 雷曜先** · 用 AI 把真实问题做成能跑、能迭代的产品：单 Agent 架构、可溯源 RAG、Vibe Coding，偶尔焊一块板子。
+[个人主页](https://nanwumei.github.io/Nanwumei-s-Personal-Homepage/) · [项目实验室](https://nanwumei.github.io/Nanwumei-s-Personal-Homepage/#projects) · [GitHub 全部仓库](https://github.com/NanWuMei?tab=repositories)
 
 </div>
 
